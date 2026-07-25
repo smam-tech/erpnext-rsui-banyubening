@@ -183,3 +183,4 @@ cython_debug/
 # Frappe Files
 docs/
 images/
+private/
